@@ -1,41 +1,43 @@
-# CrewAI Multiple Agents Project
+# CrewAI Multi-Agent Stock Analysis System
 
 ## Overview
 
 This project is a Multi-Agent AI system developed using CrewAI and Python.  
-The system contains multiple AI agents that collaborate to analyze market data and perform trading-related tasks autonomously.
+The system uses multiple AI agents to analyze stock market data and generate trading-related insights autonomously.
 
 The project demonstrates:
-- Agentic AI workflow
-- Multi-agent collaboration
-- Task orchestration
-- Tool integration
-- AI-driven automation
+- Agentic AI Workflow
+- Multi-Agent Collaboration
+- Task Orchestration
+- Tool Integration
+- AI-Driven Automation
 
 ---
 
-# Features
+## Features
 
 - Multiple AI Agents
-- Task-based Execution
-- Autonomous Workflow
+- Task-Based Workflow
+- Stock Market Analysis
+- Trading Insight Generation
 - Modular Architecture
-- AI-Powered Analysis
-- Trading & Market Analysis Workflow
+- AI-Powered Automation
 
 ---
 
-# Technologies Used
+## Technologies Used
 
 - Python
 - CrewAI
 - OpenAI API
 - LangChain
+- Streamlit
+- yFinance
 - dotenv
 
 ---
 
-# Project Structure
+## Project Structure
 
 ```bash
 CREW AI MULTIPLE AGENTS/
@@ -50,42 +52,107 @@ CREW AI MULTIPLE AGENTS/
 │
 ├── tools/
 │
+├── app.py
 ├── crew.py
 ├── main.py
 ├── requirements.txt
 ├── README.md
 ├── .gitignore
-├── .env
-│
-├── venv/
-└── __pycache__/
+└── .env
+```
 
-Features
-Multiple AI Agents
-Task-based Workflow
-Market Analysis
-Trading Decision Workflow
-Modular Project Structure
-AI Automation
+---
 
+## Agents
 
-Agents:
-Analyst Agent:
-Performs market analysis
-Identifies trends and insights
-Generates analytical output
-Trader Agent:
-Uses analysis for trading decisions
-Executes workflow tasks
-Generates trading-related responses
-Tasks:
-analyse_task.py:
+### Analyst Agent
+- Performs stock market analysis
+- Identifies trends and insights
+- Generates analytical reports
+
+### Trader Agent
+- Uses analysis for trading decisions
+- Generates trading-related insights
+- Executes workflow tasks
+
+---
+
+## Tasks
+
+### analyse_task.py
 Responsible for:
-Data analysis
-Market trend evaluation
-Insight generation
-trade_task.py:
+- Stock data analysis
+- Market trend evaluation
+- Insight generation
+
+### trade_task.py
 Responsible for:
-Trading workflow
-Trade recommendations
-Execution logic
+- Trading workflow
+- Trading recommendations
+- Decision logic
+
+---
+
+## Installation
+
+### Clone Repository
+
+```bash
+git clone https://github.com/YOUR_USERNAME/crewai-multiagent-stock-analysis.git
+```
+
+### Move to Project Folder
+
+```bash
+cd crewai-multiagent-stock-analysis
+```
+
+### Install Requirements
+
+```bash
+pip install -r requirements.txt
+```
+
+---
+
+## Run the Project
+
+```bash
+streamlit run app.py
+```
+
+---
+
+## Future Improvements
+
+- Real-Time Market API Integration
+- Advanced Financial Analysis
+- Cloud Deployment
+- RAG Integration
+- Database Support
+
+---
+
+## Skills Demonstrated
+
+- Generative AI
+- Agentic AI
+- CrewAI Framework
+- Multi-Agent Systems
+- Python Development
+- AI Workflow Automation
+- Prompt Engineering
+
+---
+
+## Author
+
+Madhuri Namburi
+
+Aspiring Generative AI Engineer
+
+---
+
+## License
+
+This project is for educational and learning purposes.
