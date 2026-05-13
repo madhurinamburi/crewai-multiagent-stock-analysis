@@ -1,0 +1,9 @@
+crewai==1.14.2
+crewai-tools==1.14.2
+python-dotenv==1.1.1
+tiktoken==0.8.0
+pydantic==2.11.9
+yfinance
+streamlit
+openai
+litellm
